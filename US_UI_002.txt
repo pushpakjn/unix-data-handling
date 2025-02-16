@@ -1,0 +1,4 @@
+sed -i '/Vikram Reddy/I s/NOIDA/Delhi/I' details.txt
+
+
+ sed -i 's/NOIDA/Delhi/I' journey-detail.txt

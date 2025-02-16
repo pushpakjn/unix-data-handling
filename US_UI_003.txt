@@ -1,0 +1,1 @@
+awk -F '|' '{sum+=$6} END {print "Total amount of tickets = " sum}' details.txt

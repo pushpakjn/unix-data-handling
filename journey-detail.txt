@@ -1,0 +1,6 @@
+Name: Vikram Reddy
+Boarding Location: Delhi
+Destination: Lucknow
+Date: 2025-07-12
+Booking Status: Pending
+Price: ₹12,000

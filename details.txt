@@ -1,0 +1,8 @@
+Passenger Name | Boarding location | Destination | Date | Booking status | Price
+Amit Sharma|Delhi|Mumbai|2025-03-15|Confirmed|20000
+Priya Verma|Kolkata|Chennai|2025-04-10|Pending|15000
+Rajesh Kumar|Bangalore|Hyderabad|2025-05-20|Cancelled|25000
+Sita Patel|Ahmedabad|Pune|2025-06-05|Confirmed|18000
+Vikram Reddy|Jaipur|Delhi|2025-07-12|Pending|12000
+Neha Singh|Bhopal|Chandigarh|2025-08-25|Confirmed|17500
+Arjun Iyer|Thiruvananthapuram|Goa|2025-09-30|Cancelled|20500
